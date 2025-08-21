@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-black">
+    <div>
+        <div class="w-[300px] h-[450px] m-[100px] ml-170 rounded-[50px] p-[40px] bg-gradient-to-br from-teal-400 to-blue-500 rounded-2xl ">
+        <!-- nav section -->
+            <div class="flex text-center gap-4">
+            <input class="border p-2 rounded-4xl outline-none" type="text" placeholder="Enter your city"
+                spellcheck="false">
+
+            <button class="bg-white p-2 rounded-4xl">
+                <img class="w-5" src="C:\Users\USER\Desktop\sharon\Weather app\Assets\search.png"></button>
+        </div>
+        <div class="flex  flex-col items-center">
+            <img class="h-20" src="Assets/sun.png" />
+            <!-- temp -->
+            <h1 class="text-center text-[2rem] font-semibold">28°c</h1>
+            <h1 class="font-semibold text-[2rem]">New York</h1>
+            <!-- humidity -->
+            <div class="flex gap-9">
+                <div class="flex pt-10">
+                    <img class="w-19 h-10" src="./assets/humidity.png">
+                    <div>
+                        <p class="font-sans text-md">60%</p>
+                        <p class="font-semibold text-md">Humidity</p>
+                    </div>
+                </div>
+                <div>
+                    <!-- wind -->
+                    <div class="flex pt-10">
+                        <img class="w-15 h-13" src="./assets/wind.png">
+                        <div>
+                            <p class="font-sans text-md">17 km/h</p>
+                            <p class="font-semibold text-md">Wind Speed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    
+</body>
+</html>
